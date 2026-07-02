@@ -35,14 +35,25 @@ click "Generate" → run the resulting `.bat`.
    reads `case.xml` for identity/size, then calls `IntellaCmd.exe
    -exportSourceList` to list sources already indexed — used both to display
    the case's current content and to avoid double-indexing.
+![alt](https://github.com/jmcierniewski/IntellaFeeder/blob/af051dbbe7d74d94a02028b0f5778c62b67a52b0/Pictures/IF1.png
+)
+
 2. **Case detail** (tab 2): a read-only, human-friendly view of `case.xml`,
    `case.prefs` and the case's task list (`tasks2.json`).
+
+![alt](https://github.com/jmcierniewski/IntellaFeeder/blob/af051dbbe7d74d94a02028b0f5778c62b67a52b0/Pictures/IF2.png)
+
+
 3. **Import** (tab 3, the main tab): paste one path per line (forensic images
    on one side, folders/files on the other). Click "Récapituler" to build a
    table of sources — already-indexed ones are flagged automatically. Tick
    which annex tasks to run per source (dynamic T1/T2… columns, one per task
    found in the loaded task file), pick an analysis profile per source, then
    click "Générer".
+
+![alt](https://github.com/jmcierniewski/IntellaFeeder/blob/af051dbbe7d74d94a02028b0f5778c62b67a52b0/Pictures/IF3.png)
+
+
 4. **Profiles** (tab 4): named sets of Intella indexing options (mail
    archives, chat processing, embedded images, MIME/file-name filters, VSS,
    deleted-item recovery…), stored as one JSON file per profile, shared across
@@ -50,9 +61,18 @@ click "Generate" → run the resulting `.bat`.
    source already configured inside Intella's own GUI ("Info Profil" button
    on the inventory tab translates its exported indexing options into a
    ready-to-save profile).
+
+![alt](https://github.com/jmcierniewski/IntellaFeeder/blob/af051dbbe7d74d94a02028b0f5778c62b67a52b0/Pictures/IF4.png)
+
+![alt](https://github.com/jmcierniewski/IntellaFeeder/blob/af051dbbe7d74d94a02028b0f5778c62b67a52b0/Pictures/IF5.png)
+
+
 5. **Journal** (tab 5) and **Help** (tab 6): activity log with export, and an
    in-app, end-user-oriented help screen (workflow, tips, size-limit
    behaviour, the multi-segment integrity workaround, MIME filter reference).
+
+![alt](https://github.com/jmcierniewski/IntellaFeeder/blob/af051dbbe7d74d94a02028b0f5778c62b67a52b0/Pictures/IF6.png)
+
 
 ## What gets generated
 
@@ -180,8 +200,18 @@ cocher des cases → cliquer « Générer » → lancer le `.bat` produit.
    -exportSourceList` pour lister les sources déjà indexées — utilisé à la
    fois pour afficher le contenu actuel du cas et pour éviter la double
    indexation.
+
+![alt](https://github.com/jmcierniewski/IntellaFeeder/blob/af051dbbe7d74d94a02028b0f5778c62b67a52b0/Pictures/IF1.png)
+
+
+
 2. **Détail du cas** (onglet 2) : vue lecture seule et humanisée de
    `case.xml`, `case.prefs` et de la liste des tâches du cas (`tasks2.json`).
+
+![alt](https://github.com/jmcierniewski/IntellaFeeder/blob/af051dbbe7d74d94a02028b0f5778c62b67a52b0/Pictures/IF2.png)
+
+
+
 3. **Import** (onglet 3, l'onglet principal) : on colle un chemin par ligne
    (images forensiques d'un côté, dossiers/fichiers de l'autre). « Récapituler »
    construit un tableau des sources — celles déjà indexées sont signalées
@@ -189,6 +219,11 @@ cocher des cases → cliquer « Générer » → lancer le `.bat` produit.
    exécuter (colonnes dynamiques T1, T2…, une par tâche du fichier de tâches
    chargé), on choisit un profil d'analyse par source, puis on clique
    « Générer ».
+
+![alt](https://github.com/jmcierniewski/IntellaFeeder/blob/af051dbbe7d74d94a02028b0f5778c62b67a52b0/Pictures/IF3.png)
+
+
+
 4. **Profils** (onglet 4) : jeux nommés d'options d'indexation Intella
    (archives de messagerie, traitement des conversations, images intégrées,
    filtres MIME/nom de fichier, VSS, récupération d'éléments supprimés…),
@@ -196,11 +231,20 @@ cocher des cases → cliquer « Générer » → lancer le `.bat` produit.
    peut être créé de toutes pièces ou déduit d'une source déjà réglée dans la
    GUI Intella elle-même (le bouton « Info Profil » de l'onglet Inventaire
    traduit ses options d'indexation exportées en un profil prêt à enregistrer).
+
+![alt](https://github.com/jmcierniewski/IntellaFeeder/blob/af051dbbe7d74d94a02028b0f5778c62b67a52b0/Pictures/IF4.png)
+
+![alt](https://github.com/jmcierniewski/IntellaFeeder/blob/af051dbbe7d74d94a02028b0f5778c62b67a52b0/Pictures/IF5.png)
+
+
 5. **Journal** (onglet 5) et **Aide** (onglet 6) : journal d'activité
    exportable, et un écran d'aide intégré destiné à l'utilisateur final
    (déroulé, astuces, comportement en cas de dépassement de volume,
    contournement du bug d'intégrité multi-tronçons, référence des filtres
    MIME).
+
+![alt](https://github.com/jmcierniewski/IntellaFeeder/blob/af051dbbe7d74d94a02028b0f5778c62b67a52b0/Pictures/IF6.png)
+
 
 ## Ce qui est généré
 
