@@ -53,6 +53,14 @@ click "Generate" → run the resulting `.bat`.
 
 ![alt](https://github.com/jmcierniewski/IntellaFeeder/blob/af051dbbe7d74d94a02028b0f5778c62b67a52b0/Pictures/IF3.png)
 
+Once you click on “Generate import files,” the folder where they were created opens automatically. You can then simply double-click the .bat file to start the import process in Intella.
+The “Import (run the .bat)” button performs exactly the same action.
+At the end of the import, a summary of the log files generated in the same directory as the .bat file is displayed.
+Finally, clicking on “Validate operations” triggers a new scan of the Intella case. If the sources you attempted to import were successfully processed, this step will confirm it.
+
+
+
+![alt](https://github.com/jmcierniewski/IntellaFeeder/blob/1d80a992335fbe71c401ede5147ae5c79f5e4f95/Pictures/IF3.5.png)
 
 4. **Profiles** (tab 4): named sets of Intella indexing options (mail
    archives, chat processing, embedded images, MIME/file-name filters, VSS,
@@ -204,7 +212,6 @@ cocher des cases → cliquer « Générer » → lancer le `.bat` produit.
 ![alt](https://github.com/jmcierniewski/IntellaFeeder/blob/af051dbbe7d74d94a02028b0f5778c62b67a52b0/Pictures/IF1.png)
 
 
-
 2. **Détail du cas** (onglet 2) : vue lecture seule et humanisée de
    `case.xml`, `case.prefs` et de la liste des tâches du cas (`tasks2.json`).
 
@@ -222,7 +229,13 @@ cocher des cases → cliquer « Générer » → lancer le `.bat` produit.
 
 ![alt](https://github.com/jmcierniewski/IntellaFeeder/blob/af051dbbe7d74d94a02028b0f5778c62b67a52b0/Pictures/IF3.png)
 
+Une fois que vous cliquez sur « Générer les fichiers d’import », le dossier dans lequel ils ont été créés s’ouvre automatiquement. Il suffit ensuite de double-cliquer sur le fichier .bat pour lancer l’importation dans Intella.
+Le bouton « Import (run the .bat) » effectue exactement la même action.
+À la fin de l’import, un résumé des journaux de log, générés dans le même dossier que le fichier .bat, est affiché.
+Enfin, cliquer sur « Valider les opérations » lance un nouveau scan du cas Intella. Si les sources que vous avez tenté d’intégrer ont été correctement importées, cette étape vous le confirme.
 
+
+![alt](https://github.com/jmcierniewski/IntellaFeeder/blob/1d80a992335fbe71c401ede5147ae5c79f5e4f95/Pictures/IF3.5.png)
 
 4. **Profils** (onglet 4) : jeux nommés d'options d'indexation Intella
    (archives de messagerie, traitement des conversations, images intégrées,
