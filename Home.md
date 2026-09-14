@@ -137,6 +137,7 @@ imported.
 
 *The generated `.bat`, one resilient IntellaCmd command per source.*
 
+![Import Bat](https://github.com/jmcierniewski/IntellaFeeder/blob/main/Pictures/V3/05_Import%20sources%20bat2.jpg)
 
 
 
@@ -459,7 +460,7 @@ qui a réellement été importé.
 
 *Le `.bat` généré, une commande IntellaCmd résiliente par source.*
 
-![Import des sources, .bat généré](https://github.com/jmcierniewski/IntellaFeeder/blob/main/Pictures/V3/05_Import%20sources%20bat.jpg)
+![Import Bat](https://github.com/jmcierniewski/IntellaFeeder/blob/main/Pictures/V3/05_Import%20sources%20bat2.jpg)
 
 
 *Les logs du dernier run relus pour confirmer ce qui a réellement été importé.*
